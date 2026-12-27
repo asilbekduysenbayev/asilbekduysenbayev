@@ -12,7 +12,6 @@ I build websites, Telegram bots and AI tools in Uzbekistan. I also teach compute
 | :--- | :--- |
 | [UQoder MS ↗](https://uqoder.vercel.app/) | Interest-based feeds, messaging and video with autoplay off by default. |
 | [Lahza Taklif ↗](https://lahzataklif.vercel.app/) | Digital invitations guests can open on their phones. |
-| [15-maktab](https://github.com/duysenboyevasilbek-eng/15maktab.uz) | A school website built with HTML. |
 
 **Tools I use**　 `JavaScript` · `HTML` · `CSS` · `Python` · `Supabase` · `Vercel`
 
