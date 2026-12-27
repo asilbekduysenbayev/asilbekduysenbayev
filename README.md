@@ -1,4 +1,4 @@
-![Asilbek Duysenbayev — Web developer, founder of UQoder MS](./banner.svg?v=fd2a7e05)
+![Asilbek Duysenbayev — Web developer, founder of UQoder MS](https://raw.githubusercontent.com/duysenboyevasilbek-eng/duysenboyevasilbek-eng/fd2a7e051a349178249014636609f16bd968eb2d/banner.svg)
 
 [Portfolio](https://asilbek-uz.vercel.app/)  ·  [Telegram](https://t.me/asilbek_d09)  ·  [Instagram](https://www.instagram.com/asilbek_d099/)
 
