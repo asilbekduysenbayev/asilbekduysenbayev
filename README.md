@@ -1,16 +1,21 @@
-## Hi there 👋
+![Asilbek Duysenbayev — Web developer, founder of UQoder MS](./banner.svg)
 
-<!--
-**duysenboyevasilbek-eng/duysenboyevasilbek-eng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[Portfolio](https://asilbek-uz.vercel.app/)  ·  [Telegram](https://t.me/asilbek_d09)  ·  [Instagram](https://www.instagram.com/asilbek_d099/)
 
-Here are some ideas to get you started:
+### Salom, I’m Asilbek 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I build websites, Telegram bots and AI tools in Uzbekistan. I also teach computer skills in Uzbek. My current project is **UQoder MS**, a social platform where people choose what they want to follow and when to watch the next video.
+
+### Selected projects
+
+| Project | What I’m building |
+| :--- | :--- |
+| [UQoder MS ↗](https://uqoder.vercel.app/) | Interest-based feeds, messaging and video with autoplay off by default. |
+| [Lahza Taklif ↗](https://lahzataklif.vercel.app/) | Digital invitations guests can open on their phones. |
+| [15-maktab](https://github.com/duysenboyevasilbek-eng/15maktab.uz) | A school website built with HTML. |
+
+**Tools I use**　 `JavaScript` · `HTML` · `CSS` · `Python` · `Supabase` · `Vercel`
+
+### GitHub activity
+
+![Contribution calendar with a moving blue trail](./activity.svg)

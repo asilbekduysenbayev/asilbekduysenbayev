@@ -1,0 +1,29 @@
+name: Update contribution calendar
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['README.md', '.github/activity.cjs', '.github/workflows/activity.yml']
+  schedule:
+    - cron: '17 2 * * *'
+permissions:
+  contents: write
+jobs:
+  calendar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read contribution counts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api graphql -f login="$GITHUB_REPOSITORY_OWNER" -f query='query($login:String!){user(login:$login){contributionsCollection{contributionCalendar{totalContributions weeks{contributionDays{contributionCount weekday}}}}}}' --jq '.data.user.contributionsCollection.contributionCalendar' > "$RUNNER_TEMP/calendar.json"
+          node .github/activity.cjs "$RUNNER_TEMP/calendar.json"
+      - name: Save calendar
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add activity.svg
+          git diff --cached --quiet && exit 0
+          git commit -m "Refresh contribution calendar"
+          git push
